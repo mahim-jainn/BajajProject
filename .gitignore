@@ -6,6 +6,6 @@
 .vscode/
 *.iml
 .env
-!.env.example
+.env.example
 coverage/
 *.log
